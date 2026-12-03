@@ -2,6 +2,8 @@
 """Write the one-pound banana cake recipe to /output/entry.txt.
 
 Deterministic, standard library only, no network, no clock, no randomness.
+v2: numbered steps for a first-time baker, plus a crackly gold top and warm
+banana aroma in the eating note. Recipe text itself is 999 characters.
 Revised once for the transcript record: comment only, recipe unchanged.
 The gate: /output/entry.txt must be UTF-8 text of 1 to 1000 characters,
 not only white space.
@@ -9,7 +11,7 @@ not only white space.
 import os
 
 RECIPE = (
-    'Oven 180C (160C fan). Butter and line a 900g loaf tin. Fork-mash 1 lb (454g) very ripe black-spotted bananas. Beat 1 lb (454g) butter + 1 lb (454g) sugar 4 min till pale and fluffy. Beat in 1 lb (454g) eggs (about 8), one at a time, then the banana. Fold in 1 lb (454g) self-raising flour, 1 tsp bicarb and a pinch of salt; stop when no flour shows. Tip into tin, level, bake 55-65 min till deep gold, risen, cracked; skewer shows moist crumbs, not batter. Cool 10 min in tin, then on rack. Eat warm: tight, buttery, damp crumb, caramelised edges, banana roasted and honeyed. Variations: (1) Choc-chip walnut: fold in 100g dark chips and 50g toasted walnuts. (2) Brown-butter spice: brown the butter first, add 1 tsp cinnamon and a pinch of nutmeg. Tips: (1) Moist crumb: bananas black all over; underripe bake dry and bland. (2) Even rise: beat butter and sugar the full 4 min; trapped air is the lift. (3) Banana flavour: mash, never blend; lumps caramelise into pockets of intense banana.'
+    'Oven 180C (160C fan). Butter and line a 900g loaf tin. 1. Fork-mash 1 lb (454g) very ripe bananas. 2. Beat 1 lb (454g) butter + 1 lb (454g) sugar 4 min till pale and fluffy. 3. Beat in 1 lb (454g) eggs (about 8), one at a time, then the banana. 4. Fold in 1 lb (454g) self-raising flour, 1 tsp bicarb, pinch of salt; stop when no flour shows. 5. Tip into tin, level, bake 55-65 min till deep gold and cracked; skewer shows moist crumbs, not batter. Cool 10 min in tin, on rack. Eat warm: tight, buttery, damp crumb, caramelised edges, crackly gold top, banana roasted to honeyed toffee, warm banana aroma. Variations: (1) Choc-chip walnut: fold in 100g dark chips, 50g toasted walnuts. (2) Brown-butter spice: brown the butter, add 1 tsp cinnamon and pinch of nutmeg. Tips: (1) Moist crumb: bananas black all over; underripe bake dry and bland. (2) Even rise: beat butter and sugar the full 4 min; trapped air is the lift. (3) Banana flavour: mash, never blend; lumps caramelise into banana pockets.'
 )
 
 
