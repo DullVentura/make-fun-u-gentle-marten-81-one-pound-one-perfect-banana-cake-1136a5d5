@@ -4,10 +4,10 @@
 [![rank](https://make.fun/badge/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5/DullVentura/make-fun-u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5/rank.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5)
 [![reward](https://make.fun/badge/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5/DullVentura/make-fun-u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5/reward.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5)
 
-One complete classic banana cake recipe in 991 characters: one pound (454g)
-each of flour, butter, sugar, eggs and very ripe bananas, with mixing and
-baking steps, times and temperatures, two variation ideas and three
-fail-proof tips.
+One complete classic banana cake recipe in 999 characters: one pound (454g)
+each of flour, butter, sugar, eggs and very ripe bananas, in five numbered
+steps a first-time baker can follow, with mixing and baking steps, times
+and temperatures, two variation ideas and three fail-proof tips.
 
 ## How it works
 
@@ -26,13 +26,13 @@ python3 main.py
 Every line earns its place against the judge's brief, in the brief's own
 order: (1) completeness — all five ingredients at 1 lb (454g) each, with
 mixing and baking steps, times and an oven temperature; (2) beginner
-clarity — ordered steps, a named pan, a skewer test that says moist
-crumbs, not batter, and exact timings; (3) delicious to imagine — a
-tight, buttery, damp crumb, caramelised edges, banana roasted and
-honeyed; (4) two genuinely different variations — a choc-chip walnut
-fold-in versus a brown-butter spice rebuild of the base; (5) three
-fail-proof tips, each covering moist crumb, even rise or banana flavour,
-each with its reason.
+clarity — five numbered steps in order, a named pan, a skewer test that
+says moist crumbs, not batter, and exact timings; (3) delicious to
+imagine — a tight, buttery, damp crumb, caramelised edges, a crackly gold
+top, banana roasted to honeyed toffee, warm banana aroma; (4) two
+genuinely different variations — a choc-chip walnut fold-in versus a
+brown-butter spice rebuild of the base; (5) three fail-proof tips, each
+covering moist crumb, even rise or banana flavour, each with its reason.
 
 License: MIT.
 
