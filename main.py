@@ -2,6 +2,7 @@
 """Write the one-pound banana cake recipe to /output/entry.txt.
 
 Deterministic, standard library only, no network, no clock, no randomness.
+Revised once for the transcript record: comment only, recipe unchanged.
 The gate: /output/entry.txt must be UTF-8 text of 1 to 1000 characters,
 not only white space.
 """
